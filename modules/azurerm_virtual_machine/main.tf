@@ -5,7 +5,7 @@ resource "azurerm_network_interface" "nic" {
   resource_group_name = each.value.rg_name
 
   ip_configuration {
-    name                          = "dhondhu"
+    name                          = "enterprise"
     subnet_id                     = data.azurerm_subnet.subnet[each.key].id
     private_ip_address_allocation = "Dynamic"
   }
